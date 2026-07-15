@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# dev dependencies
+.pytest_cache 
+.ruff_cache 
+
+
+
+# Virtual environments
+.venv
+
+# miniredis's persistence files
+*.aof

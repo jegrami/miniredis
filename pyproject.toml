@@ -1,0 +1,18 @@
+[project]
+name = "miniredis"
+version = "0.1.0"
+requires-python = ">=3.10"
+author = {name = "Jeremiah Igrami", email = "jegrami.dev@gmail.com"}
+description = "An in-memory TCP key-value cache with pluggable eviction policies, TTL, and AOF persistence."
+readme = "README.md"
+dependencies = []
+
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+    "ruff>=0.15.21",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
